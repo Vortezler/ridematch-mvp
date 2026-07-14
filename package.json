@@ -1,0 +1,14 @@
+{
+  "name": "ridematch-mvp",
+  "version": "0.1.0",
+  "description": "Peer-to-peer carpooling MVP — passengers find drivers already headed their way.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
