@@ -3,3 +3,5 @@ data/db.json
 .vercel/
 .DS_Store
 *.log
+
+.vercel
